@@ -60,6 +60,7 @@ typedef enum {
     WRISTBAND_MOTION_EVT,
     WRISTBAND_WIRELESS_CHARGING_EVT,
 } wristbandStatus_t;
+```
 
 ## BLE Subopcodes
 ```
