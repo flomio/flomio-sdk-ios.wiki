@@ -6,7 +6,7 @@ This post will document the Flomio Communication Protocol. The Flomio Comm Proto
 ```
 // Message Length Boundaries
 #define FLOMIO_MIN_MESSAGE_LENGTH               3
-#define FLOMIO_MAX_MESSAGE_LENGTH               256  //opcode, sub-opcode, and length
+#define FLOMIO_MAX_MESSAGE_LENGTH               256
 
 // Message Protocol
 #define FLOMIO_MESSAGE_OPCODE_POSITION          0
