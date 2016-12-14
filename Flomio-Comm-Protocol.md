@@ -2,7 +2,6 @@ This post will document the Flomio Communication Protocol. The Flomio Comm Proto
 
 ## Message Structure
 
-
 ![image](https://cloud.githubusercontent.com/assets/876837/21177724/61776e7c-c1ba-11e6-8cee-1af8ba8e603e.png)
 ```
 // Message Length Boundaries
