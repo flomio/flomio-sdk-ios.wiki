@@ -25,4 +25,99 @@ typedef enum
 } flomio_opcode_t;
 ```
 
+## Info Subopcodes
+```
+// Flomio Info subopcodes
+typedef enum
+{
+    FLOMIO_INFO_HW_REV = 0,
+    FLOMIO_INFO_SW_REV,
+    FLOMIO_STATUS_BATTERY,
+    FLOMIO_STATUS_SNIFFTHRESH,
+    FLOMIO_STATUS_SNIFFCALIB
+} flomio_info_opcodes_t;
 
+// Flomio Sniffer subopcodes
+typedef enum
+{
+    FLOMIO_SNIFF_CONFIG_INCREMENT_THRESHOLD = 0,
+    FLOMIO_SNIFF_CONFIG_DECREMENT_THRESHOLD,
+    FLOMIO_SNIFF_CONFIG_RESET_THRESHOLD,
+    FLOMIO_SNIFF_CONFIG_SET_MAX_THRESHOLD
+} flomio_sniff_config_opcodes_t;
+```
+
+## Misc Subopcodes
+```
+// FloBLE Misc subopcodes
+typedef enum {
+    WRISTBAND_HAPTIC_EVT,
+    WRISTBAND_SW1_EVT,
+    WRISTBAND_SW2_EVT,
+    WRISTBAND_SW3_EVT,
+    WRISTBAND_SW4_EVT,
+    WRISTBAND_ORIENTATION_EVT,
+    WRISTBAND_MOTION_EVT,
+    WRISTBAND_WIRELESS_CHARGING_EVT,
+} wristbandStatus_t;
+
+## BLE Subopcodes
+```
+// Flomio BLE subopcodes
+typedef enum
+{
+    FLOMIO_BLE_DISCONNECT_OP = 0,
+} flomio_ble_opcodes_t;
+```
+
+## NFC Supopcodes
+```
+// Flomio NFC subopcodes
+typedef enum
+{
+    // General NFC commands
+    COMM_START 			= 0x80,
+    COMM_END 			= 0x81,
+    NFC_TEST_CONFIG 	= 0x82,
+    TRF_SETTINGS  		= 0x83,
+    
+    // P2P Commands
+    P2P_START_CMD 		= 0xA0,
+    P2P_STOP_CMD 		= 0xA1,
+    P2P_PUSH_PAYLOAD 	= 0xA2,
+    
+    // CE Commands
+    CE_START_CMD 		= 0xC0,
+    CE_STOP_CMD 		= 0xC1,
+    CE_NDEF_CONFIG 		= 0xC2,
+    
+    // RW Commands
+    RW_START_CMD 		= 0xE0,
+    RW_STOP_CMD 		= 0xE1,
+    RW_FORMAT_PAYLOAD 	= 0xE2,
+    RW_WRITE_TAG 		= 0xE3
+    
+}tNFCControllerCommands;
+
+// States for all NFC protocol state machines
+typedef enum {
+    NFC_STATE_IDLE = 0,
+    NFC_TARGET_WAIT_FOR_ACTIVATION,
+    NFC_PROTOCOL_ACTIVATION,
+    NFC_PARAMETER_SELECTION,
+    NFC_DATA_EXCHANGE_PROTOCOL,
+    NFC_MIFARE_DATA_EXCHANGE_PROTOCOL,
+    NFC_DEACTIVATION,
+    NFC_DISABLED
+} tNfcState;
+
+typedef union {
+    struct
+    {
+        uint8_t bNfcModePoll 	: 1;
+        uint8_t bNfcModeListen 	: 1;
+        uint8_t bReserved		: 1;
+    }bits;
+    uint8_t ui8Byte;
+} tNfcMode;
+```
