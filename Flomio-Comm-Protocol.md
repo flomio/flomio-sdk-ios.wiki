@@ -71,7 +71,7 @@ typedef enum
 } flomio_ble_opcodes_t;
 ```
 
-## NFC Supopcodes
+## NFC Subopcodes
 ```
 // Flomio NFC subopcodes
 typedef enum
