@@ -10,7 +10,7 @@ This post will document the Flomio Communication Protocol. The Flomio Comm Proto
 
 // Message Protocol
 #define FLOMIO_MESSAGE_OPCODE_POSITION          0
-#define FLOMIO_MESSAGE_SUB_OPCODE_POSITION      1
+#define FLOMIO_MESSAGE_SUBOPCODE_POSITION      1
 #define FLOMIO_MESSAGE_LENGTH_POSITION          2
 #define FLOMIO_MESSAGE_PAYLOAD_POSITION         3
 ```
